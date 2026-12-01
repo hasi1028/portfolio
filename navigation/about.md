@@ -81,6 +81,7 @@ Flags are made using Wikipedia images
 - I did all my 5 years of Elementary school at Del Sur Elementary. I did TK there aswell.
 - I completed all 3 years of middle school at Oak Valley Middle School.
 - I am currently enrolled in Del Norte High School.
+- I have been playing tennis for the last 3 years and am on the school team.
 
 ### Culture, Family, and Fun
 
