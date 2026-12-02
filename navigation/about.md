@@ -4,18 +4,18 @@ title: About
 permalink: /about/
 comments: true
 gallery_images:
-  - baby
-  - function
-  - functionn
-  - indian
-  - kids
-  - life
-  - omg
-  - parents
-  - party
-  - selfie
-  - selfiee
-  - travel
+  - baby.jpg
+  - function.jpg
+  - functionn.jpg
+  - indian.jpg
+  - kids.jpg
+  - life.jpg
+  - omg.jpg
+  - parents.jpg
+  - party.jpg
+  - selfie.jpg
+  - selfiee.jpg
+  - travel.jpg
 
 ---
 
@@ -105,9 +105,11 @@ Assign the one-per-line front matter list for the gallery iteration.
   {% comment %}
   Render one OCS thumbnail for each filename in the list.{% endcomment %}
   {% for image in gallery_images %}
+ <div class="ocs__grid ocs__grid--gallery">
+  {% for image in gallery_images %}
   <div class="ocs__grid-cell">
     <div class="ocs__image-frame ocs__image-frame--cover ocs__image-frame--thumbnail">
-      <img src="C:\Users\hasit\OneDrive\Pictures for About" alt="Image {{forloop.index}}">
+      <img src="{{ '/images/' | append: image | relative_url }}" alt="Image {{forloop.index}}">
     </div>
   </div>
   {% endfor %}
