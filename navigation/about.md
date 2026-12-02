@@ -94,18 +94,10 @@ Everything for me, as for many others, revolves around family and faith.
 - My favorite thing to do with my family is playing cards and going bowling
 - We all also love to travel over breaks and see new places. We specifically love going to Europe.
 
-<comment>
-Gallery of Pics
-</comment>
-{% comment %}
-Assign the one-per-line front matter list for the gallery iteration.
-{% endcomment %}
+
+<!-- Gallery of Pics -->
 {% assign gallery_images = page.gallery_images %}
 <div class="ocs__grid ocs__grid--gallery">
-  {% comment %}
-  Render one OCS thumbnail for each filename in the list.{% endcomment %}
-  {% for image in gallery_images %}
- <div class="ocs__grid ocs__grid--gallery">
   {% for image in gallery_images %}
   <div class="ocs__grid-cell">
     <div class="ocs__image-frame ocs__image-frame--cover ocs__image-frame--thumbnail">
