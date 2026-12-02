@@ -91,6 +91,7 @@ Everything for me, as for many others, revolves around family and faith.
 - Most of my family lives in India, though I still have relatives I meet that live in the U.S
 - I love to spend lots of time with my family becuase they make me laugh 
 - My favorite thing to do with my family is playing cards and going bowling
+- We all also love to travel over breaks and see new places. We specifically love going to Europe.
 
 <comment>
 Gallery of Pics
