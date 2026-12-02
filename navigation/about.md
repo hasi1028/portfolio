@@ -4,18 +4,19 @@ title: About
 permalink: /about/
 comments: true
 gallery_images:
-  - missionary.jpg
-  - john_tamara.jpg
-  - tamara_fam.jpg
-  - surf.jpg
-  - john_lora.jpg
-  - lora_fam.jpg
-  - lora_fam2.jpg
-  - pj_party.jpg
-  - trent_family.png
-  - claire.jpg
-  - grandkids.jpg
-  - farm.jpg
+  - baby
+  - function
+  - functionn
+  - indian
+  - kids
+  - life
+  - omg
+  - parents
+  - party
+  - selfie
+  - selfiee
+  - travel
+
 ---
 
 <!-- markdownlint-disable MD033 -->
@@ -106,7 +107,7 @@ Assign the one-per-line front matter list for the gallery iteration.
   {% for image in gallery_images %}
   <div class="ocs__grid-cell">
     <div class="ocs__image-frame ocs__image-frame--cover ocs__image-frame--thumbnail">
-      <img src="{{site.baseurl}}/images/about/{{image}}" alt="Image {{forloop.index}}">
+      <img src="C:\Users\hasit\OneDrive\Pictures for About" alt="Image {{forloop.index}}">
     </div>
   </div>
   {% endfor %}
