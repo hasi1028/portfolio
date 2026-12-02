@@ -4,18 +4,18 @@ title: About
 permalink: /about/
 comments: true
 gallery_images:
-  - baby.jpg
-  - function.jpg
-  - functionn.jpg
-  - indian.jpg
-  - kids.jpg
-  - life.jpg
-  - omg.jpg
-  - parents.jpg
-  - party.jpg
-  - selfie.jpg
-  - selfiee.jpg
-  - travel.jpg
+  - baby.jpg.JPG
+  - function.jpg.jpeg
+  - functionn.jpg.JPG
+  - indian.jpg.jpeg
+  - kids.jpg.jpg
+  - life.jpg.JPEG
+  - omg.jpg.jpeg
+  - parents.jpg.jpeg
+  - party.jpg.jpeg
+  - selfie.jpg.JPG
+  - selfiee.jpg.jpeg
+  - travel.jpg.JPEG
 
 ---
 
