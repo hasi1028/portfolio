@@ -76,7 +76,7 @@ Flags are made using Wikipedia images
     }
 </script>
 
-### Journey through Life
+### My Education
 
 - I have lived in San Diego my whole life. I never really moved around and have just lived in the same neighborhood for most my life.
 - I did all my 5 years of Elementary school at Del Sur Elementary. I did TK there aswell.
