@@ -82,6 +82,10 @@ Flags are made using Wikipedia images
 - I am currently enrolled in Del Norte High School.
 - I have been playing tennis for the last 3 years and am on the school team.
 
+### Interesting Fact
+
+I am allergic to Avocadoes. Everythim I eat them my stomach hurts badly for the next couple hours.
+
 ### Culture, Family, and Fun
 
 Everything for me, as for many others, revolves around family and faith.
