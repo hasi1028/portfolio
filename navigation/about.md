@@ -35,27 +35,25 @@ Flags are made using Wikipedia images
 </div>
 
 <script>
+    <script>
     // 1. Make a connection to the HTML container defined in the HTML div
     var container = document.getElementById("grid_container"); // This container connects to the HTML div
 
     // 2. Define a JavaScript object for our http source and our data rows for the Living in the World grid
-   var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
-var living_in_the_world = [
-    {"Flag": "4/41/Flag_of_India.svg", "Description": "India - Most of my family lives here and we visit every 2 years."},
-    {"Flag": "0/03/Flag_of_Italy.svg", "Description": "Italy - It has the most beautiful architecture and tasty food."},
-    {"Flag": "9/9a/Flag_of_Spain.svg", "Description": "Spain - One of my favorite places in urope and such a gorgeous place."},
-    {"Flag": "b/ba/Flag_of_Germany.svg", "Description": "Germany - Had amazing landscapes and museums."}
-];
+    var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
+    var living_in_the_world = [
+        {"flag": "4/41/Flag_of_India.svg", "description": "India - Most of my family lives here and we visit every 2 years."},
+        {"flag": "0/03/Flag_of_Italy.svg", "description": "Italy - It has the most beautiful architecture and tasty food."},
+        {"flag": "9/9a/Flag_of_Spain.svg", "description": "Spain - One of my favorite places in Europe and such a gorgeous place."},
+        {"flag": "b/ba/Flag_of_Germany.svg", "description": "Germany - Had amazing landscapes and museums."}
+    ];
 
-   
-
-    // 3a. The OCS card grid adjusts its columns to the available space.
-
-    // 3b. Build grid items inside of our container for each row of data
+    // 3. Build grid items inside of our container for each row of data
     for (const location of living_in_the_world) {
         // Create a grid cell for each location
         var gridItem = document.createElement("div");
         gridItem.className = "ocs__grid-cell";
+
         // Add "img" HTML tag for the flag
         var img = document.createElement("img");
         img.className = "ocs__image-frame ocs__image-frame--thumbnail";
@@ -66,14 +64,9 @@ var living_in_the_world = [
         var description = document.createElement("p");
         description.textContent = location.description; // extract the description
 
-        // Add "p" HTML tag for the greeting
-        var greeting = document.createElement("p");
-        greeting.textContent = location.greeting;  // extract the greeting
-
-        // Append img and p HTML tags to the grid item DIV
+        // Append img and description HTML tags to the grid item DIV
         gridItem.appendChild(img);
         gridItem.appendChild(description);
-        gridItem.appendChild(greeting);
 
         // Append the grid item DIV to the container DIV
         container.appendChild(gridItem);
