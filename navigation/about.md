@@ -84,7 +84,7 @@ Flags are made using Wikipedia images
 
 ### Interesting Fact
 
-I am allergic to Avocadoes. Everythim I eat them my stomach hurts badly for the next couple hours.
+I am allergic to Avocadoes. Everytime I eat them, my stomach hurts badly for the next couple hours.
 
 ### Culture, Family, and Fun
 
