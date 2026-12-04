@@ -23,7 +23,7 @@ gallery_images:
 
 ## As a conversation Starter
 
-Here are some places I have lived.
+Here are some places I have visited.
 
 <comment>
 Flags are made using Wikipedia images
@@ -39,11 +39,15 @@ Flags are made using Wikipedia images
     var container = document.getElementById("grid_container"); // This container connects to the HTML div
 
     // 2. Define a JavaScript object for our http source and our data rows for the Living in the World grid
-    var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
-    var living_in_the_world = [
-        {"flag": "0/01/Flag_of_California.svg", "greeting": "Hey", "description": "California - forever"},
+   var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
+var living_in_the_world = [
+    {"Flag": "4/41/Flag_of_India.svg", "Description": "India - Most of my family lives here and we visit every 2 years."},
+    {"Flag": "0/03/Flag_of_Italy.svg", "Description": "Italy - It has the most beautiful architecture and tasty food."},
+    {"Flag": "9/9a/Flag_of_Spain.svg", "Description": "Spain - One of my favorite places in urope and such a gorgeous place."},
+    {"Flag": "b/ba/Flag_of_Germany.svg", "Description": "Germany - Had amazing landscapes and museums."}
+];
 
-    ];
+   
 
     // 3a. The OCS card grid adjusts its columns to the available space.
 
