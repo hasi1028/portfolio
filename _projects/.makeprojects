@@ -9,10 +9,12 @@
 # Example: games/cs-pathway:dev
 
 # === NESTED STRUCTURE (organized by category) ===
+
 # Games
 games/castle-game
 games/gamify
 games/red-riding
+games/ornament_game
 
 # Systems
 systems/blogs:dev
