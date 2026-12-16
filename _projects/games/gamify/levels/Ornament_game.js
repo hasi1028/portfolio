@@ -1,6 +1,6 @@
-import GameControl from '/assets/js/GameEnginev1/essentials/GameControl.js';
-import GameEnvBackground from '/assets/js/GameEnginev1/essentials/GameEnvBackground.js';
-import ClickerGame from '/assets/js/GameEnginev1/essentials/ClickerGame.js';
+import GameControl from './assets/js/GameEnginev1/essentials/GameControl.js';
+import GameEnvBackground from './assets/js/GameEnginev1/essentials/GameEnvBackground.js';
+import ClickerGame from './assets/js/GameEnginev1/essentials/ClickerGame.js';
 
 class GameLevelClicker {
   static displayName = "Build A Christmas Tree!";
