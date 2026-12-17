@@ -3,7 +3,7 @@ import GameEnvBackground from '/assets/js/GameEnginev1.1/essentials/GameEnvBackg
 import ClickerGame from '/assets/js/GameEnginev1.1/essentials/ClickerGame.js';
 
 class GameLevelClicker {
-  static displayName = "Build A Christmas Tree!";
+  static displayName = "Build A Christmas Tree!"; 
 
   constructor(gameEnv) {
     const path = gameEnv.path;
