@@ -1,11 +1,11 @@
-import GameControl from '/assets/js/GameEnginev1.1/essentials/GameControl.js';
-import GameEnvBackground from '/assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
-import Barrier from '/assets/js/GameEnginev1.1/essentials/Barrier.js';
-import PlayerPlatformer from '/assets/js/GameEnginev1.1/essentials/PlayerPlatformer.js';
-import PlatformChallenge from '/assets/js/GameEnginev1.1/essentials/PlatformChallenge.js';
+import GameControl from '@assets/js/GameEnginev1.1/essentials/GameControl.js';
+import GameEnvBackground from '@assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
+import Barrier from '@assets/js/GameEnginev1.1/essentials/Barrier.js';
+import PlayerPlatformer from '@assets/js/GameEnginev1.1/essentials/PlayerPlatformer.js';
+import PlatformChallenge from '@assets/js/GameEnginev1.1/essentials/PlatformChallenge.js';
 
 class GameLevelPlatform {
-  static displayName = "Reach for the Sleigh!";
+  static displayName = "Winterhouse Adventure";
 
   constructor(gameEnv) {
     const path = gameEnv.path;
@@ -38,16 +38,16 @@ class GameLevelPlatform {
         data: {
           id: "player",
           name: "Santa",
-          src: path + "/images/projects/gamebuilder/templates/platform/sprites/santa.png",
+          src: path + "/images/projects/winter-game/steve.png",
           SCALE_FACTOR: 8,
           STEP_FACTOR: 1200,
           ANIMATION_RATE: 20,
           INIT_POSITION: { x: 0.1, y: 0.5 },
-          pixels: { width: 384, height: 192 },
-          orientation: { rows: 2, columns: 4 },
-          down: { row: 0, start: 0, columns: 1 },
+          pixels: { width: 128, height: 256 },
+          orientation: { rows: 8, columns: 4 },
+          down: { row: 0, start: 0, columns: 4 },
           left: { row: 1, start: 0, columns: 4 },
-          right: { row: 0, start: 0, columns: 4 },
+          right: { row: 2, start: 0, columns: 4 },
           hitbox: { widthPercentage: 0.2, heightPercentage: 0.2 },
           keypress: { up: 87, left: 65, down: 83, right: 68 },
           gravityAcceleration: 0.5,
@@ -59,14 +59,14 @@ class GameLevelPlatform {
         data: {
           coins: [
             {
-              src: path + "/images/projects/gamebuilder/templates/platform/obstacles/coin.png",
+              src: path + "/images/projects/winter-game/platform/coin.png",
               x: 0.9,
               y: 0.8,
               pixels: { width: 400, height: 300 },
               size: 0.06
             },
             {
-              src: path + "/images/projects/gamebuilder/templates/platform/obstacles/coin.png",
+              src: path + "/images/projects/winter-game/platform/coin.png",
               x: 0.2,
               y: 0.4,
               pixels: { width: 400, height: 300 },
@@ -75,7 +75,7 @@ class GameLevelPlatform {
           ],
           enemies: [
             {
-              src: path + "/images/projects/gamebuilder/templates/platform/sprites/snowman.png",
+              src: path + "/images/projects/winter-game/platform/snowman.png",
               x: 0.6,
               y: 0.8,
               pixels: { width: 308, height: 327 },
@@ -90,5 +90,6 @@ class GameLevelPlatform {
   }
 }
 
+export default GameLevelPlatform;
 export const gameLevelClasses = [GameLevelPlatform];
 export { GameControl };

@@ -15,6 +15,7 @@ games/castle-game
 games/gamify
 games/red-riding
 games/ornament_game
+games/winter-game
 
 # Systems
 systems/blogs:dev

@@ -1,8 +1,8 @@
-import GameControl from '/assets/js/GameEnginev1.1/essentials/GameControl.js';
-import GameEnvBackground from '/assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
-import PlayerDriver from '/assets/js/GameEnginev1.1/essentials/PlayerDriver.js';
-import LapRace from '/assets/js/GameEnginev1.1/essentials/LapRace.js';
-import Character from '/assets/js/GameEnginev1.1/essentials/Character.js';
+import GameControl from '@assets/js/GameEnginev1.1/essentials/GameControl.js';
+import GameEnvBackground from '@assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
+import PlayerDriver from '@assets/js/GameEnginev1.1/essentials/PlayerDriver.js';
+import LapRace from '@assets/js/GameEnginev1.1/essentials/LapRace.js';
+import Character from '@assets/js/GameEnginev1.1/essentials/Character.js';
 
 class GameLevelRacing {
   static displayName = "Holiday Dash!";
@@ -22,7 +22,7 @@ class GameLevelRacing {
         data: {
           id: "car-1",
           name: "Blue Car",
-          src: path + "/images/projects/gamebuilder/templates/racing/Directions_blue_car.png",
+          src: path + "/images/projects/winter-game/racing/Directions_blue_car.png",
           SCALE_FACTOR: 10,
           STEP_FACTOR: 1100,
           heading: Math.PI / 2,
@@ -41,7 +41,7 @@ class GameLevelRacing {
         data: {
           id: "car-2",
           name: "Red Car",
-          src: path + "/images/projects/gamebuilder/templates/racing/Directions_red_car.png",
+          src: path + "/images/projects/winter-game/racing/Directions_red_car.png",
           SCALE_FACTOR: 10,
           STEP_FACTOR: 1100,
           heading: Math.PI / 2,
@@ -59,7 +59,7 @@ class GameLevelRacing {
         class: Character,
         data: {
           id: "obstacle-1",
-          src: path + "/images/projects/gamebuilder/templates/racing/BoxObstacle.png",
+          src: path + "/images/projects/winter-game/racing/BoxObstacle.png",
           SCALE_FACTOR: 10,
           INIT_POSITION: { x: 0.8, y: 0.5 },
           pixels: { width: 676, height: 369 },
@@ -80,5 +80,6 @@ class GameLevelRacing {
   }
 }
 
+export default GameLevelRacing;
 export const gameLevelClasses = [GameLevelRacing];
 export { GameControl };
