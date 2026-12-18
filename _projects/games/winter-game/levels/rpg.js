@@ -13,8 +13,8 @@ class GameLevelPlatform {
       {
         class: GameEnvBackground,
         data: {
-          name: "Winter",
-          src: "https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/kmtvip5e37cjfzynlpw3"
+          name: "Winterhouse",
+          src: "https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/h73em0pu7womy6y64xct"
         }
       },
       {
@@ -60,8 +60,8 @@ class GameLevelPlatform {
           coins: [
             {
               src: path + "/images/projects/gamebuilder/templates/platform/obstacles/coin.png",
-              x: 0.6,
-              y: 0.2,
+              x: 0.9,
+              y: 0.8,
               pixels: { width: 400, height: 300 },
               size: 0.06
             },
@@ -73,7 +73,17 @@ class GameLevelPlatform {
               size: 0.06
             }
           ],
-          enemies: []
+          enemies: [
+            {
+              src: path + "/images/projects/gamebuilder/templates/platform/sprites/snowman.png",
+              x: 0.6,
+              y: 0.8,
+              pixels: { width: 308, height: 327 },
+              name: "Enemy",
+              size: 0.12,
+              patrol: 0.08
+            }
+          ]
         }
       }
     ];
